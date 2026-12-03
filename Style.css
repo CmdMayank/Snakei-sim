@@ -16,6 +16,7 @@ body {
     --bg-primary-color : wheat;
     --bg-primary2 : cyan;
     --bg-fillColor : black;
+    --bg-food-color : red;
 
     /* Text Colors */
 
@@ -90,4 +91,8 @@ section .infos {
 }
 .fill {
     background-color: #ffffff;
+}
+
+.food {
+    background-color: var(--bg-food-color);
 }
